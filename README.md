@@ -1,5 +1,7 @@
 # dsh-break-reminder
 
+**简体中文** | [English](./README.en.md)
+
 <img src="./icon.svg" width="64" alt="休息提醒图标">
 
 一个简单的 DeepSeek Harness（DSH）Windows 桌面休息提醒插件。忙了一阵，温和地提醒你起来走走、伸展一下，或者接杯水。
