@@ -2,4 +2,4 @@
     - id: dsh-break-reminder
       name: '@local/dsh-break-reminder'
       config:
-        intervalMinutes: 50
+        intervalMinutes: 45

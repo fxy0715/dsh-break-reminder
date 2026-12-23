@@ -1,5 +1,5 @@
 ﻿param(
-  [ValidateRange(1, 1440)][int]$IntervalMinutes = 50,
+  [ValidateRange(1, 1440)][int]$IntervalMinutes = 45,
   [ValidateRange(0, 2147483647)][int]$ParentPid = 0,
   [switch]$Preview,
   [switch]$Bridge

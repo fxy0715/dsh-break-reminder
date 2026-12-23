@@ -13,7 +13,7 @@ export function apply(ctx, config = {}) {
   if (!config || typeof config !== 'object' || Array.isArray(config)) {
     throw new Error('[dsh-break-reminder] config must be an object.');
   }
-  const intervalMinutes = config.intervalMinutes === undefined ? 50 : config.intervalMinutes;
+  const intervalMinutes = config.intervalMinutes === undefined ? 45 : config.intervalMinutes;
   if (!Number.isInteger(intervalMinutes) || intervalMinutes < 1 || intervalMinutes > 1440) {
     throw new Error('[dsh-break-reminder] intervalMinutes must be an integer from 1 to 1440.');
   }
